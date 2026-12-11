@@ -1,0 +1,33 @@
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.site-main { flex: 1; }
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+}
+.afisha, .team, .features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.afisha {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.afisha-card {
+  flex: 1 1 220px;
+  border: 2px solid #e11d48;
+  border-radius: 12px;
+  padding: 10px ;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  /* рамка/бейдж — цвет из README команды */
+}
